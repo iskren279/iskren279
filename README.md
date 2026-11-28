@@ -23,25 +23,19 @@ I've developed my software development skills through the Mission Ready programm
 
 ## 💻 Level 4 Projects
 
-### Mission 1 — Podiatry Website
-
-A website project developed as part of the Mission Ready Level 4 programme.
-
-[View Live Project](https://mission-1-podiatry-website.netlify.app/) | [View Source Code](https://github.com/iskren279/Finished-mission-1)
-
-### Mission 2 — Personal Finance Tracker
+### Mission 1 — Personal Finance Tracker
 
 A personal finance tracking application developed as part of the Mission Ready Level 4 programme.
 
 [View Live Project](https://mission-2-personal-finance-tracker.netlify.app/) | [View Source Code](https://github.com/iskren279/Mission2)
 
-### Mission 3 — Level Up Works Frontend
+### Mission 2 — Level Up Works Frontend
 
 A frontend application developed as part of the Mission Ready Level 4 programme.
 
 [View Live Project](https://mission-3-level-up-works.netlify.app/) | [View Source Code](https://github.com/iskren279/mission-3-level-up-works-frontend)
 
-### Mission 4 — Level Up Works Backend
+### Mission 3 — Level Up Works Backend
 
 A backend application developed as part of the Mission Ready Level 4 programme.
 
@@ -126,6 +120,13 @@ A team full-stack web application based on the Z Energy customer experience, inc
 **Technologies:** React, Express, MongoDB, MapLibre, JavaScript, Git/GitHub
 
 - [View Live Project](https://z-energy-station-finder.netlify.app/) | [View Source Code](https://github.com/iskren279/Z-energy)
+
+### Mission 6 — Podiatry Website
+
+A website project developed as part of the Mission Ready Level 4 programme.
+
+[View Live Project](https://mission-1-podiatry-website.netlify.app/) | [View Source Code](https://github.com/iskren279/Finished-mission-1)
+
   
 
 ## 📚 Additional Learning Projects
