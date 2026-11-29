@@ -175,6 +175,8 @@ A banking application demonstrating user authentication, account transactions, t
 
 **Demo login:** Username: `js` | Password: `1111`
 
+**When making transfers** use name jd as transfer to, and then enter the amount you want to transfer 
+
 [View Live Project](https://bankist.netlify.app/) |  [View Source Code](https://github.com/iskren279/bankist-map)
 
 #### Bankist Website
